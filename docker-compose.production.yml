@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/alandeveloper/portfolio:latest
+    build: .
     restart: unless-stopped
     mem_limit: 192m
     cpus: 0.45
