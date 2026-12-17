@@ -9,7 +9,7 @@
     "greeting": "Olá! Eu sou",
     "name": "Alan Santos",
     "role": "Desenvolvedor de Software Pleno",
-    "description": "Desenvolvedor Full Stack com mais de 4 anos de experiência, apaixonado por criar aplicações web de ponta a ponta.   Atuo tanto no frontend com Vue.js quanto na estruturação de sistemas no backend (PHP/Laravel), além de gerenciar a infraestrutura com Docker, Linux e CI/CD.Como estudante de Engenharia de Computação (UFPEL), trago uma visão sólida de performance e arquitetura, garantindo que cada projeto seja eficiente e escalável do banco de dados à interface.",
+    "description": "Desenvolvedor Full Stack com mais de 4 anos de experiência, apaixonado por criar aplicações web de ponta a ponta.   Atuo tanto no frontend com Vue.js quanto na estruturação de sistemas no backend (PHP/Laravel), além de gerenciar a infraestrutura com Docker, Linux e CI/CD. Como Engenheiro de Computação, trago uma visão sólida de performance e arquitetura, garantindo que cada projeto seja eficiente e escalável do banco de dados à interface.",
     "cta": "Ver Projetos",
     "whatsapp": "Está procurando um profissional? Entre em contato pelo WhatsApp para discutirmos oportunidades."
   },
@@ -77,6 +77,10 @@
     "anatox": {
       "title": "Anato-X",
       "description": "Sistema educacional para a Faculdade de Odontologia da UFPel, com gerenciamento de conteúdo, permissões granulares e editor de radiografias. Desenvolvido com Vue 3, TypeScript, Tailwind CSS, Laravel, MySQL e Redis, com auxílio de IA."
+    },
+    "arob": {
+      "title": "Arob",
+      "description": "Sistema web que responde \"o que está aberto agora?\" na cidade de Pelotas, RS, com lista de estabelecimentos abertos, carrossel de eventos ao vivo e painel administrativo completo. Desenvolvido com Vue 3, TypeScript, Tailwind CSS, Laravel, MySQL e Redis, com auxílio de IA."
     }
   },
   "about": {
@@ -87,7 +91,7 @@
   "education": {
     "title": "Jornada Educacional",
     "course1": "Engenharia de Computação",
-    "period1": "2020 - Presente",
+    "period1": "2020 - 2026",
     "inst1": "UFPEL Campus Anglo",
     "course2": "Técnico em Informática para Internet",
     "period2": "2016 - 2019",

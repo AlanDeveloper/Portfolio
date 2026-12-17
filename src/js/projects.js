@@ -1,5 +1,11 @@
 const projects = [
   {
+    id: "arob",
+    image: "src/assets/img/projects/arob.png",
+    github: null,
+    live: "https://arob.com.br",
+  },
+  {
     id: "anatox",
     image: "src/assets/img/projects/anatox.png",
     github: null,

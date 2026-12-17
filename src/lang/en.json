@@ -9,7 +9,7 @@
     "greeting": "Hi there! I'm",
     "name": "Alan Santos",
     "role": "Mid-level Software Developer",
-    "description": "Full Stack Developer with over 4 years of experience, passionate about building end-to-end web applications.   I work on both frontend interfaces (Vue.js) and robust backend logic (PHP/Laravel), while managing infrastructure with Docker, Linux, and CI/CD.As a Computer Engineering student (UFPEL), I bring a strong focus on performance and architecture, ensuring every project is efficient and scalable from the database to the UI.",
+    "description": "Full Stack Developer with over 4 years of experience, passionate about building end-to-end web applications. I work on both frontend interfaces (Vue.js) and robust backend logic (PHP/Laravel), while managing infrastructure with Docker, Linux, and CI/CD. As a Computer Engineer, I bring a strong focus on performance and architecture, ensuring every project is efficient and scalable from the database to the UI.",
     "cta": "View Projects",
     "whatsapp": "Looking for a professional? Contact me on WhatsApp to discuss opportunities."
   },
@@ -77,6 +77,10 @@
     "anatox": {
       "title": "Anato-X",
       "description": "Educational system for UFPel's School of Dentistry, featuring content management, granular permissions, and an X-ray editor. Built with Vue 3, TypeScript, Tailwind CSS, Laravel, MySQL, and Redis, with AI assistance."
+    },
+    "arob": {
+      "title": "Arob",
+      "description": "Web system that answers \"what is open now?\" in the city of Pelotas, RS, with a list of open establishments, a live events carousel and a complete admin panel. Developed with Vue 3, TypeScript, Tailwind CSS, Laravel, MySQL and Redis, with AI assistance."
     }
   },
   "about": {
@@ -87,7 +91,7 @@
   "education": {
     "title": "Education Journey",
     "course1": "Computer Engineering",
-    "period1": "2020 - Present",
+    "period1": "2020 - 2026",
     "inst1": "UFPEL Anglo Campus",
     "course2": "Information Technology Technician",
     "period2": "2016 - 2019",
